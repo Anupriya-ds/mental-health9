@@ -1,0 +1,6 @@
+{
+  "name": "Sanctuary",
+  "description": "A calm, emotionally intelligent mental health journaling, confidant chat, and voice analysis app for college students and working professionals.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
